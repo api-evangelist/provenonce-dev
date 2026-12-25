@@ -1,4 +1,4 @@
-# provenonce.dev
+# Provenonce
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,100 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-provenonce.dev is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://provenonce.dev/
+Provenonce provides cryptographic identity infrastructure for AI agents: a permanent agent hash, SIGIL naming (a verified identity class and tier), signed passports verifiable offline by third parties, heartbeat liveness proofs, VDF-based beats proofs of computational work, and lineage chains for spawned child agents, with some operations settled via Solana (SOL) transactions. It publishes the open-source @provenonce/mcp server (MIT, npm, stdio) listed in the official MCP Registry. As of 2026-12-24 its websites provenonce.dev and provenonce.io return HTTP 402 DEPLOYMENT_DISABLED on every path.
+
+**Areas:** Company · AI Agents · Agent Identity · Cryptography · Model Context Protocol · Provenance · Solana
+
+## Provenonce on APIs.io
+
+Everything profiled for Provenonce is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/provenonce-dev/](https://apis.io/providers/provenonce-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Provenonce Registry API](https://apis.io/apis/provenonce-dev/provenonce-registry-api/) — REST API (/api/v1) behind Provenonce's agent identity registry, covering agent registration, heartbeat liveness, SIGIL naming, signed passports,…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Provenonce Authentication](https://apis.io/security/provenonce-dev/provenonce-dev-authentication/)
+- [Provenonce Domain Security](https://apis.io/security/provenonce-dev/provenonce-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Provenonce Plans Pricing](https://apis.io/plans/provenonce-dev/provenonce-dev-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Provenonce Rate Limits](https://apis.io/rate-limits/provenonce-dev/provenonce-dev-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://provenonce.dev/)
+- [GitHub](https://github.com/ProvenonceAI)
+
+## API Evangelist rating
+
+**Kin Score 27.0** — thin · rubric 0.27.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 57.4 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 28.4 |
+
+**Agent readiness 14.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/provenonce-dev/](https://apis.io/providers/provenonce-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Provenonce: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/provenonce-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
